@@ -1,0 +1,73 @@
+# =============================================
+# Keil MDK-ARM Build Outputs
+# =============================================
+STM32F103_LineTrack_Car/Objects/
+STM32F103_LineTrack_Car/Listings/
+STM32F103_LineTrack_Car/DebugConfig/
+STM32F103_LineTrack_Car/RTE/
+
+# =============================================
+# Keil MDK Generated / User-specific Files
+# =============================================
+*.uvguix.*
+*.scvd
+*.uvoptx.bak
+keilkill.bat
+
+# Build logs
+*.log
+
+# Text exports
+main.txt
+
+# =============================================
+# Compiled / Intermediate Files (any location)
+# =============================================
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.elf
+*.map
+*.lst
+*.lnp
+*.sct
+*.dep
+*.iex
+*.htm
+*.bak
+*.ddk
+*.edk
+*.mpf
+*.mpj
+*.obj
+*.omf
+*.plg
+*.rpt
+*.tmp
+*.__i
+*.tra
+JLinkLog.txt
+
+# =============================================
+# Claude Code (local config)
+# =============================================
+.claude/
+
+# =============================================
+# IDE / Editor
+# =============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# =============================================
+# OS Generated
+# =============================================
+.DS_Store
+Thumbs.db
+Desktop.ini
